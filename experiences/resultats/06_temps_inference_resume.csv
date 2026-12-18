@@ -1,0 +1,4 @@
+modele,temps_median_global_ms,temps_moyen_ms,fps_equivalent
+YOLO11n,91.0,89.4,11.0
+SSD300-VGG16,608.5,640.6,1.6
+Faster R-CNN,5329.4,5170.8,0.2

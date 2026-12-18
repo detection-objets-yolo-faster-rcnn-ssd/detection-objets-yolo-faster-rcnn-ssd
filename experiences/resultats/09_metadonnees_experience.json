@@ -1,0 +1,22 @@
+{
+  "device": "cpu",
+  "python": "3.12.3",
+  "torch": "2.16.0+cpu",
+  "seuil_principal": 0.25,
+  "images": [
+    "01_rue_bus",
+    "02_rue_dense",
+    "03_rue_soir",
+    "04_personnes_occlusion",
+    "05_interieur_salon",
+    "06_interieur_restaurant",
+    "07_interieur_cafe",
+    "08_petits_objets_chats"
+  ],
+  "modeles": [
+    "YOLO11n",
+    "SSD300-VGG16",
+    "Faster R-CNN"
+  ],
+  "repetitions_timing": 5
+}

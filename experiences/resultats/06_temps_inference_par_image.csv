@@ -1,0 +1,25 @@
+modele,image,temps_median_ms,temps_moyen_ms,ecart_type_ms,fps_equivalent,repetitions,device
+YOLO11n,01_rue_bus,90.7,89.5,4.8,11.03,5,cpu
+SSD300-VGG16,01_rue_bus,871.4,800.6,122.2,1.15,5,cpu
+Faster R-CNN,01_rue_bus,5272.6,5300.8,406.7,0.19,5,cpu
+YOLO11n,02_rue_dense,91.3,90.7,49.1,10.96,5,cpu
+SSD300-VGG16,02_rue_dense,597.6,638.7,127.1,1.67,5,cpu
+Faster R-CNN,02_rue_dense,5530.8,5633.4,195.7,0.18,5,cpu
+YOLO11n,03_rue_soir,94.7,94.9,3.2,10.56,5,cpu
+SSD300-VGG16,03_rue_soir,606.6,623.2,39.4,1.65,5,cpu
+Faster R-CNN,03_rue_soir,4907.4,4885.1,124.5,0.2,5,cpu
+YOLO11n,04_personnes_occlusion,83.2,65.2,29.4,12.02,5,cpu
+SSD300-VGG16,04_personnes_occlusion,611.7,636.4,73.5,1.63,5,cpu
+Faster R-CNN,04_personnes_occlusion,5840.0,6020.8,452.1,0.17,5,cpu
+YOLO11n,05_interieur_salon,91.8,82.2,23.9,10.89,5,cpu
+SSD300-VGG16,05_interieur_salon,610.4,637.6,39.6,1.64,5,cpu
+Faster R-CNN,05_interieur_salon,4052.8,4068.1,189.9,0.25,5,cpu
+YOLO11n,06_interieur_restaurant,83.9,66.6,27.1,11.92,5,cpu
+SSD300-VGG16,06_interieur_restaurant,603.0,636.5,48.0,1.66,5,cpu
+Faster R-CNN,06_interieur_restaurant,5386.1,5396.8,121.2,0.19,5,cpu
+YOLO11n,07_interieur_cafe,91.2,90.7,2.8,10.96,5,cpu
+SSD300-VGG16,07_interieur_cafe,633.7,653.5,50.1,1.58,5,cpu
+Faster R-CNN,07_interieur_cafe,5396.3,5391.0,250.4,0.19,5,cpu
+YOLO11n,08_petits_objets_chats,88.6,75.6,23.4,11.29,5,cpu
+SSD300-VGG16,08_petits_objets_chats,590.7,614.4,60.5,1.69,5,cpu
+Faster R-CNN,08_petits_objets_chats,4980.5,5075.2,374.3,0.2,5,cpu

@@ -1,0 +1,7 @@
+modele,image,nb_detections,score_moyen,score_max,classes,temps_ms,imgsz
+YOLO11n,02_rue_dense,4,0.316,0.386,"car×3, traffic light×1",44.1,320
+YOLO11n,02_rue_dense,22,0.496,0.848,"car×11, person×7, traffic light×4",36.0,640
+YOLO11n,02_rue_dense,37,0.565,0.905,"car×14, person×14, traffic light×8, handbag×1",239.2,1280
+YOLO11n,07_interieur_cafe,5,0.393,0.504,"chair×2, dining table×1, bench×1, person×1",95.8,320
+YOLO11n,07_interieur_cafe,18,0.434,0.737,"chair×12, person×4, dining table×2",103.6,640
+YOLO11n,07_interieur_cafe,33,0.532,0.853,"chair×17, person×7, dining table×5, laptop×2, potted plant×1, tv×1",332.3,1280

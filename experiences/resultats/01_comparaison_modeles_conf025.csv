@@ -1,0 +1,25 @@
+modele,image,nb_detections,score_moyen,score_max,classes,temps_ms
+YOLO11n,01_rue_bus,5,0.837,0.94,"person×4, bus×1",1335.1
+SSD300-VGG16,01_rue_bus,4,0.87,0.999,"person×3, bus×1",1631.0
+Faster R-CNN,01_rue_bus,7,0.807,0.998,"person×4, bus×1, tie×1, handbag×1",5623.8
+YOLO11n,02_rue_dense,22,0.496,0.848,"car×11, person×7, traffic light×4",298.7
+SSD300-VGG16,02_rue_dense,19,0.418,0.715,"person×13, car×6",598.1
+Faster R-CNN,02_rue_dense,66,0.723,0.997,"person×32, car×20, traffic light×13, handbag×1",8189.7
+YOLO11n,03_rue_soir,7,0.607,0.868,"car×6, bus×1",454.1
+SSD300-VGG16,03_rue_soir,4,0.571,0.771,"car×3, bus×1",622.5
+Faster R-CNN,03_rue_soir,34,0.57,0.992,"car×22, traffic light×5, person×4, bus×1, truck×1, umbrella×1",5298.6
+YOLO11n,04_personnes_occlusion,3,0.691,0.84,"person×2, tie×1",216.2
+SSD300-VGG16,04_personnes_occlusion,3,0.75,0.998,"person×2, tie×1",597.0
+Faster R-CNN,04_personnes_occlusion,14,0.636,0.994,"tie×8, person×6",6586.9
+YOLO11n,05_interieur_salon,3,0.58,0.873,"chair×1, potted plant×1, tv×1",212.0
+SSD300-VGG16,05_interieur_salon,2,0.679,0.984,"chair×1, tv×1",759.8
+Faster R-CNN,05_interieur_salon,5,0.739,0.989,"chair×1, vase×1, potted plant×1, book×1, tv×1",6110.0
+YOLO11n,06_interieur_restaurant,10,0.609,0.871,"chair×8, wine glass×1, dining table×1",155.7
+SSD300-VGG16,06_interieur_restaurant,10,0.54,0.941,"chair×7, dining table×3",791.3
+Faster R-CNN,06_interieur_restaurant,78,0.513,0.995,"dining table×30, chair×23, cup×12, person×4, wine glass×4, traffic light×2, bowl×1, car×1, bottle×1",5963.0
+YOLO11n,07_interieur_cafe,18,0.434,0.737,"chair×12, person×4, dining table×2",158.2
+SSD300-VGG16,07_interieur_cafe,6,0.646,0.846,"chair×3, person×2, dining table×1",599.1
+Faster R-CNN,07_interieur_cafe,79,0.558,0.994,"chair×29, dining table×29, person×8, potted plant×6, cup×1, couch×1, book×1, tv×1, laptop×1, bottle×1, bench×1",5085.8
+YOLO11n,08_petits_objets_chats,4,0.753,0.928,"cat×2, remote×1, couch×1",72.2
+SSD300-VGG16,08_petits_objets_chats,5,0.61,0.962,"cat×2, remote×1, couch×1, bed×1",697.3
+Faster R-CNN,08_petits_objets_chats,7,0.76,0.989,"cat×2, remote×2, couch×2, bed×1",6096.8

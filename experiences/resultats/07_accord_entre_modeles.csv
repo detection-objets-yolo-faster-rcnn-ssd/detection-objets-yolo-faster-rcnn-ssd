@@ -1,0 +1,4 @@
+paire,detections_modele_a,detections_modele_b,appariements_iou_050,part_a_appariee_%,part_b_appariee_%,iou_moyenne_appariements
+YOLO11n ↔ SSD300-VGG16,72,53,35,48.6,66.0,0.78
+YOLO11n ↔ Faster R-CNN,72,290,66,91.7,22.8,0.808
+SSD300-VGG16 ↔ Faster R-CNN,53,290,43,81.1,14.8,0.749

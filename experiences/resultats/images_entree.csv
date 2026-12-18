@@ -1,0 +1,9 @@
+image,description,largeur,hauteur,taille_ko
+01_rue_bus,Rue : bus et personnes proches,810,1080,134
+02_rue_dense,Rue dense : véhicules et feux éloignés,1200,800,259
+03_rue_soir,"Rue le soir : voitures et bus, faible lumière",1200,1501,357
+04_personnes_occlusion,Personnes proches et foule floue,1280,720,49
+05_interieur_salon,"Intérieur simple : chaise, lampe, télévision",1200,1059,161
+06_interieur_restaurant,Restaurant : nombreuses chaises et tables,1200,800,257
+07_interieur_cafe,"Café : personnes, chaises, tables, ordinateurs",1200,900,339
+08_petits_objets_chats,"Chats et télécommandes, objets fins",640,480,169

@@ -1,0 +1,4 @@
+modele,total_detections_8_images,detections_moyennes_par_image,score_moyen_des_images,temps_median_global_ms,fps_equivalent_median
+YOLO11n,72,9.0,0.626,91.0,11.0
+SSD300-VGG16,53,6.6,0.636,608.5,1.6
+Faster R-CNN,290,36.2,0.663,5329.4,0.2

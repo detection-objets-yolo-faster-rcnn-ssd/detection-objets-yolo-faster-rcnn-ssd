@@ -1,0 +1,16 @@
+modele,image,nb_detections,score_moyen,score_max,classes,temps_ms,variante
+YOLO11n,originale,5,0.837,0.94,"person×4, bus×1",38.4,originale
+SSD300-VGG16,originale,4,0.87,0.999,"person×3, bus×1",675.2,originale
+Faster R-CNN,originale,7,0.807,0.998,"person×4, bus×1, tie×1, handbag×1",5802.1,originale
+YOLO11n,sombre,6,0.761,0.947,"person×4, bus×1, skateboard×1",38.1,sombre
+SSD300-VGG16,sombre,4,0.864,0.999,"person×3, bus×1",647.2,sombre
+Faster R-CNN,sombre,7,0.827,0.999,"person×5, bus×1, tie×1",5297.6,sombre
+YOLO11n,floue,5,0.822,0.927,"person×4, bus×1",100.1,floue
+SSD300-VGG16,floue,4,0.801,1.0,"person×3, bus×1",793.5,floue
+Faster R-CNN,floue,9,0.694,0.998,"person×4, book×3, bus×2",5004.3,floue
+YOLO11n,bruitee,6,0.778,0.9,"person×4, bus×1, skateboard×1",87.5,bruitee
+SSD300-VGG16,bruitee,4,0.851,0.999,"person×3, bus×1",684.6,bruitee
+Faster R-CNN,bruitee,10,0.677,0.999,"person×4, bus×1, tie×1, handbag×1, potted plant×1, cell phone×1, cup×1",5380.3,bruitee
+YOLO11n,basse_resolution,5,0.803,0.918,"person×4, bus×1",75.3,basse_resolution
+SSD300-VGG16,basse_resolution,4,0.796,1.0,"person×3, bus×1",595.3,basse_resolution
+Faster R-CNN,basse_resolution,8,0.719,0.998,"person×4, bus×2, book×2",5475.7,basse_resolution

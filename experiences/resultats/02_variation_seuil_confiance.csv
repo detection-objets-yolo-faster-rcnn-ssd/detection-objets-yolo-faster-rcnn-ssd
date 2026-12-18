@@ -1,0 +1,25 @@
+modele,image,nb_detections,score_moyen,score_max,classes,temps_ms,seuil_confiance
+YOLO11n,01_rue_bus,6,0.717,0.94,"person×4, bus×1, skateboard×1",62.6,0.1
+YOLO11n,01_rue_bus,5,0.837,0.94,"person×4, bus×1",103.1,0.25
+YOLO11n,01_rue_bus,5,0.837,0.94,"person×4, bus×1",125.5,0.5
+YOLO11n,01_rue_bus,4,0.891,0.94,"person×3, bus×1",113.6,0.7
+SSD300-VGG16,01_rue_bus,16,0.312,0.999,"person×14, bus×1, car×1",0.0,0.1
+SSD300-VGG16,01_rue_bus,4,0.87,0.999,"person×3, bus×1",0.0,0.25
+SSD300-VGG16,01_rue_bus,4,0.87,0.999,"person×3, bus×1",0.0,0.5
+SSD300-VGG16,01_rue_bus,3,0.936,0.999,"person×2, bus×1",0.0,0.7
+Faster R-CNN,01_rue_bus,12,0.533,0.998,"person×5, bus×2, tie×1, handbag×1, sports ball×1, cell phone×1, potted plant×1",0.0,0.1
+Faster R-CNN,01_rue_bus,7,0.807,0.998,"person×4, bus×1, tie×1, handbag×1",0.0,0.25
+Faster R-CNN,01_rue_bus,5,0.988,0.998,"person×4, bus×1",0.0,0.5
+Faster R-CNN,01_rue_bus,5,0.988,0.998,"person×4, bus×1",0.0,0.7
+YOLO11n,06_interieur_restaurant,25,0.337,0.871,"chair×17, dining table×3, wine glass×2, person×1, cup×1, umbrella×1",121.5,0.1
+YOLO11n,06_interieur_restaurant,10,0.609,0.871,"chair×8, wine glass×1, dining table×1",101.8,0.25
+YOLO11n,06_interieur_restaurant,7,0.737,0.871,chair×7,102.7,0.5
+YOLO11n,06_interieur_restaurant,4,0.836,0.871,chair×4,100.5,0.7
+SSD300-VGG16,06_interieur_restaurant,63,0.2,0.941,"chair×32, dining table×27, book×3, sink×1",0.0,0.1
+SSD300-VGG16,06_interieur_restaurant,10,0.54,0.941,"chair×7, dining table×3",0.0,0.25
+SSD300-VGG16,06_interieur_restaurant,5,0.725,0.941,chair×5,0.0,0.5
+SSD300-VGG16,06_interieur_restaurant,3,0.839,0.941,chair×3,0.0,0.7
+Faster R-CNN,06_interieur_restaurant,100,0.442,0.995,"dining table×38, chair×32, cup×14, wine glass×5, person×4, traffic light×3, bowl×2, car×1, bottle×1",0.0,0.1
+Faster R-CNN,06_interieur_restaurant,78,0.513,0.995,"dining table×30, chair×23, cup×12, person×4, wine glass×4, traffic light×2, bowl×1, car×1, bottle×1",0.0,0.25
+Faster R-CNN,06_interieur_restaurant,32,0.725,0.995,"chair×14, dining table×8, cup×4, person×4, bowl×1, traffic light×1",0.0,0.5
+Faster R-CNN,06_interieur_restaurant,16,0.857,0.995,"chair×9, dining table×4, cup×1, bowl×1, person×1",0.0,0.7
